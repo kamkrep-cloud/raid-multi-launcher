@@ -1,0 +1,7 @@
+# Личные данные и логи, создаваемые программой при работе
+config.json
+launcher.log
+system.log
+stop.flag
+accounts/
+master/
